@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #2e0e0e;
+  color: #f5ead8;
+  font-family: 'Manrope', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #d4a93c;
+  color: #2e0e0e;
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8;
+  }
+
+  .section {
+    @apply relative py-20 sm:py-28;
+  }
+
+  .kicker {
+    @apply mb-4 inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-widest2 text-gold;
+  }
+
+  .heading {
+    @apply font-heading font-medium uppercase leading-[1.05] tracking-[0.05em] text-ivory;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gold px-6 py-3.5 text-xs font-bold uppercase tracking-[0.15em] text-cocoa transition-all duration-300 hover:bg-gold-light hover:shadow-glow active:scale-95;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-ivory/20 bg-ivory/5 px-6 py-3.5 text-xs font-bold uppercase tracking-[0.15em] text-ivory backdrop-blur transition-all duration-300 hover:border-gold/60 hover:bg-ivory/10;
+  }
+
+  .card-surface {
+    @apply rounded-2xl border border-gold/10 bg-cocoa-800/70 backdrop-blur-sm;
+  }
+
+  .pill {
+    @apply inline-flex items-center gap-2 rounded-full border border-ivory/15 bg-ivory/5 px-4 py-2 backdrop-blur;
+  }
+
+  .badge-hit {
+    @apply inline-flex items-center gap-1 rounded-full bg-gold px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider text-cocoa shadow-glow-sm;
+  }
+
+  .price-row {
+    @apply flex items-baseline justify-between gap-4 border-b border-ivory/[0.07] py-3;
+  }
+
+  .tab-pill {
+    @apply relative shrink-0 whitespace-nowrap rounded-full px-4 py-2.5 text-xs font-bold uppercase tracking-wide transition-colors;
+  }
+}
+
+/* Warm golden glow field for dark sections. */
+.bg-warm {
+  background-image: radial-gradient(
+      circle at 15% 20%,
+      rgba(212, 169, 60, 0.08),
+      transparent 40%
+    ),
+    radial-gradient(circle at 85% 80%, rgba(92, 58, 40, 0.25), transparent 45%);
+}
+
+.text-gradient-gold {
+  background: linear-gradient(100deg, #e8c766, #d4a93c, #a8842c);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
